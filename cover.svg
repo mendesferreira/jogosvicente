@@ -1,38 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Capa de modelo de jogo">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1120" />
-      <stop offset="1" stop-color="#1e3a8a" />
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.07" />
-    </pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  
+  <rect width="1280" height="720" fill="#0f172a" />
+  <circle cx="1050" cy="140" r="220" fill="#0284c7" opacity="0.18" />
+  <circle cx="220" cy="600" r="260" fill="#38bdf8" opacity="0.12" />
 
-  <rect width="800" height="450" fill="url(#bg)" />
-  <rect width="800" height="450" fill="url(#grid)" />
-  <circle cx="690" cy="60" r="150" fill="#3b82f6" opacity="0.2" />
+  
+  <rect x="0" y="610" width="1280" height="110" fill="#1e293b" />
+  <line x1="0" y1="610" x2="1280" y2="610" stroke="#38bdf8" stroke-width="4" />
 
-  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
-    <text x="56" y="72" fill="#93c5fd" font-size="15" font-weight="800" letter-spacing="4">JOGOS VR</text>
-
-    <g transform="translate(520 130)">
-      <circle cx="90" cy="90" r="86" fill="none" stroke="#334155" stroke-width="14" />
-      <circle cx="90" cy="90" r="56" fill="none" stroke="#f59e0b" stroke-width="14" />
-      <circle cx="90" cy="90" r="26" fill="#3b82f6" />
-      <circle cx="90" cy="90" r="8" fill="#ffffff" />
-    </g>
-
-    <text x="56" y="280" fill="#ffffff" font-size="54" font-weight="900" letter-spacing="-1.5">Seu jogo aqui</text>
-    <text x="58" y="320" fill="#bfdbfe" font-size="19" font-weight="600">Copie esta pasta, troque o conteúdo e entregue.</text>
-
-    <g transform="translate(58 352)">
-      <rect width="128" height="34" rx="17" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.2" />
-      <text x="64" y="22" fill="#e2e8f0" font-size="12" font-weight="700" text-anchor="middle">pasta-modelo</text>
-    </g>
-    <g transform="translate(198 352)">
-      <rect width="150" height="34" rx="17" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.2" />
-      <text x="75" y="22" fill="#e2e8f0" font-size="12" font-weight="700" text-anchor="middle">HTML + CSS + JS</text>
-    </g>
+  
+  <g transform="translate(170, 210)">
+    
+    <path d="M 18 230 L 202 230 L 202 365 Q 202 390 177 390 L 43 390 Q 18 390 18 365 Z" fill="#38bdf8" />
+    
+    <rect x="18" y="135" width="184" height="95" fill="#facc15" />
+    
+    <circle cx="65" cy="180" r="10" fill="#fef08a" />
+    <circle cx="145" cy="165" r="14" fill="#fef08a" />
+    <circle cx="110" cy="200" r="8" fill="#fef08a" />
+    
+    <path d="M 10 30 L 10 365 Q 10 400 45 400 L 175 400 Q 210 400 210 365 L 210 30" fill="none" stroke="#f8fafc" stroke-width="10" stroke-linecap="round" />
+    
+    <line x1="30" y1="120" x2="65" y2="120" stroke="#f8fafc" stroke-width="5" stroke-linecap="round" />
+    <line x1="30" y1="210" x2="55" y2="210" stroke="#f8fafc" stroke-width="5" stroke-linecap="round" />
+    <line x1="30" y1="300" x2="65" y2="300" stroke="#f8fafc" stroke-width="5" stroke-linecap="round" />
   </g>
+
+  
+  <rect x="460" y="185" width="240" height="44" rx="22" fill="#0284c7" />
+  <text x="580" y="214" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">
+    CIÊNCIAS • 10 FASES
+  </text>
+
+  <text x="460" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="78" font-weight="bold" fill="#f8fafc">
+    Química no Copo
+  </text>
+
+  <text x="460" y="385" font-family="system-ui, -apple-system, sans-serif" font-size="34" fill="#cbd5e1">
+    Misturas Homogêneas e Heterogêneas
+  </text>
+
+  <text x="460" y="455" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#38bdf8">
+    Por Ana Victoria • Turma 9 B • Robótica
+  </text>
 </svg>

@@ -1,16 +1,17 @@
 {
-  "slug": "meu-jogo",
-  "title": "Nome do meu jogo",
-  "author": "Seu nome",
-  "authorClass": "Sua turma",
-  "discipline": "Matemática",
-  "grades": ["6º", "7º"],
-  "tags": ["palavra-chave", "outra-palavra"],
-  "description": "Uma frase curta que explica o que o jogo ensina.",
-  "instructions": "Como jogar, em uma ou duas frases.",
-  "duration": 5,
+  "slug": "quimica-no-copo",
+  "title": "Química no Copo",
+  "author": "Ana Victoria",
+  "authorClass": "9 B",
+  "discipline": "Robótica",
+  "grades": ["6º ano", "7º ano", "8º ano", "9º ano"],
+  "tags": ["ciências", "misturas", "homogênea", "heterogênea", "laboratório"],
+  "description": "Misture ingredientes do dia a dia em um béquer de laboratório e descubra se a mistura formada é homogênea (1 fase) ou heterogênea (2 ou mais fases).",
+  "instructions": "Clique nos dois ingredientes da bancada para colocá-los no copo, observe o resultado visual e escolha entre Homogênea ou Heterogênea ao longo de 10 rodadas.",
+  "duration": "4 min",
   "version": "1.0.0",
   "entry": "index.html",
   "cover": "cover.svg",
-  "createdAt": "2026-11-02"
+  "createdAt": "2026-11-27"
 }
+
